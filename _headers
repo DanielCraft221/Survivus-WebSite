@@ -1,0 +1,49 @@
+# ---------- Assets com hash (_astro/*) — cache imutável de 1 ano ----------
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+  X-Robots-Tag: index, follow, max-image-preview:large
+
+# ---------- Manifest ----------
+/site.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=600
+
+# ---------- Sitemaps ----------
+/sitemap*.xml
+  Cache-Control: public, max-age=3600
+  X-Robots-Tag: index, follow
+
+# ---------- Security.txt ----------
+/.well-known/security.txt
+  Cache-Control: public, max-age=86400
+
+# ---------- Favicons e imagens ----------
+/favicon*
+  Cache-Control: public, max-age=31536000, immutable
+/images/*
+  Cache-Control: public, max-age=31536000, immutable
+/og-image.jpg
+  Cache-Control: public, max-age=31536000, immutable
+
+# ---------- HTML principal e páginas legais — cache curto (revalida) ----------
+/*
+  X-Robots-Tag: index, follow, max-image-preview:large
+  Cache-Control: public, max-age=600, must-revalidate
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# ---------- 404 — noindex ----------
+/404.html
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=600, must-revalidate
+
+# ---------- Redirects (discord, youtube, etc.) — noindex ----------
+/discord
+  X-Robots-Tag: noindex
+/youtube
+  X-Robots-Tag: noindex
+/instagram
+  X-Robots-Tag: noindex
+/tiktok
+  X-Robots-Tag: noindex

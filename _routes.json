@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": [
+    "/_astro/*",
+    "/favicon*",
+    "/images/*",
+    "/og-image.jpg",
+    "/site.webmanifest",
+    "/sitemap*.xml",
+    "/.well-known/*",
+    "/404.html"
+  ],
+  "redirects": {
+    "/discord": { "status": 301, "location": "https://discord.com/invite/hJGN3HQkmb" },
+    "/youtube": { "status": 301, "location": "https://www.youtube.com/@Survivus" },
+    "/instagram": { "status": 301, "location": "https://www.instagram.com/survivus" },
+    "/tiktok": { "status": 301, "location": "https://www.tiktok.com/@Survivus" }
+  }
+}
