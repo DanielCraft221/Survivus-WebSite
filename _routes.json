@@ -12,7 +12,7 @@
     "/404.html"
   ],
   "redirects": {
-    "/discord": { "status": 301, "location": "https://discord.com/invite/hJGN3HQkmb" },
+    "/discord": { "status": 301, "location": "https://discord.com/invite/7wp5BByQBz" },
     "/youtube": { "status": 301, "location": "https://www.youtube.com/@Survivus" },
     "/instagram": { "status": 301, "location": "https://www.instagram.com/survivus" },
     "/tiktok": { "status": 301, "location": "https://www.tiktok.com/@Survivus" }
