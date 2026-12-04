@@ -1,0 +1,4 @@
+Contact: mailto:suporte@survivus.com.br
+Expires: 2027-11-21T00:00:00Z
+Preferred-Languages: pt, en
+Canonical: https://survivus.com.br/.well-known/security.txt
